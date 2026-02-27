@@ -454,6 +454,14 @@ void SLevelEditor::RegisterEditorInputDelegates()
                 }
                 FWindowsCursor::SetMouseCursor(CursorType);
             }
+
+            if (!InMouseEvent.IsMouseButtonDown(EKeys::LeftMouseButton) &&
+                InMouseEvent.IsMouseButtonDown(EKeys::RightMouseButton))
+            {
+                ActiveViewportClient->MouseMove(InMouseEvent);
+            }
+
+        
         }));
 
     InputDelegatesHandles.Add(Handler->OnMouseUpDelegate.AddLambda([this](const FPointerEvent& InMouseEvent)

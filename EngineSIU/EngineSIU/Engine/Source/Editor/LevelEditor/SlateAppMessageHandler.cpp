@@ -320,7 +320,7 @@ void FSlateAppMessageHandler::ProcessMessage(HWND hWnd, uint32 Msg, WPARAM wPara
     case WM_NCMOUSEMOVE: // 비클라이언트 영역(창 제목 표시줄 등)에서 마우스가 움직였을 때 발생하는 메시지
     case WM_MOUSEMOVE:   // 클라이언트 영역에서 마우스가 움직였을 때 발생하는 메시지
     {
-        //UpdateCursorPosition(FWindowsCursor::GetPosition());
+        UpdateCursorPosition(FWindowsCursor::GetPosition());
         OnMouseMove(); // TODO: UE [WindowsApplication.cpp:2286]
         return;
     }

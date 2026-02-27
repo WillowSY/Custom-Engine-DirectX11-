@@ -50,8 +50,8 @@ void UEditorEngine::Init()
 
     EditorPlayer = FObjectFactory::ConstructObject<AEditorPlayer>(this);
 
-    LoadLevel("Engine/Contents/Resources/MapDesignLevel.scene");
-    ActiveWorld->GetGridMap()->LoadFromBinaryFile("Engine/Contents/Resources/MapDesignLevel.scene.mapgrid");
+    //LoadLevel("Engine/Contents/Resources/MapDesignLevel.scene");
+    //ActiveWorld->GetGridMap()->LoadFromBinaryFile("Engine/Contents/Resources/MapDesignLevel.scene.mapgrid");
 }
 
 void UEditorEngine::Release()
